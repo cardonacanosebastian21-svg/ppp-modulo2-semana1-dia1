@@ -6,7 +6,7 @@ const puerto = 3000
 app.use(express.text())
 
 app.get("/", (req, res) => {
-  res.send("Bienvenida comunidad. Este es un servidor Express para comunicación digital responsable.")
+  res.send("Bienvenida comunidad. Estamos aqui para soñar y hacer realidad nuestros sueños.")
 })
 
 app.get("/campania", (req, res) => {

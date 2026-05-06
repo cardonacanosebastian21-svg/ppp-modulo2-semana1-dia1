@@ -1,47 +1,56 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 6 de mayo del 2026
 Nombre de la rama:
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta: es una librería para Node.js que funciona 
+como un esqueleto para crear sitios web y aplicaciones.
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta:Node.js es el entorno de ejecución (el motor) y 
+Express es la herramienta (el framework) que corre sobre él. 
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: Este comando descarga e integra el framework Express 
+en tu proyecto de Node.js.
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: levantar el servidor.
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta: es una dirección específica (URL) en tu servidor 
+que responde a una acción del usuario.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta: para pedir o consultar información al servidor sin modificar nada.
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta: para enviar o crear información nueva en el servidor.
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta: es la abreviatura de Request (Petición). 
+Es un objeto que contiene toda la información que el usuario (el cliente) 
+le envía al servidor.
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta:es la abreviatura de Response (Respuesta). 
+Es el objeto que el servidor utiliza para enviarle algo de vuelta al usuario.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: es ideal para crear herramientas comunitarias porque permite 
+construir sistemas donde las personas pueden intercambiar información de 
+forma rápida, económica y personalizada.

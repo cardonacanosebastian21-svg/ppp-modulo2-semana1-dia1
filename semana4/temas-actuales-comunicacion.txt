@@ -1,28 +1,33 @@
 Temas actuales de comunicación digital – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 6 de mayo del 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Lee los temas sugeridos por el docente de comunicaciones durante la clase y responde.
 
 1. ¿Qué tema actual se mencionó en la clase?
 Ejemplos: desinformación, IA generativa, confianza en noticias, convivencia digital, gobernanza de plataformas, violencia digital, participación juvenil.
 
-Respuesta:
+Respuesta: convivencia digital
 
 2. ¿Por qué ese tema afecta la participación ciudadana?
 
-Respuesta:
+Respuesta: Una mala convivencia digital, marcada por la polarización o el acoso, desincentiva a las personas a expresar sus opiniones por miedo a represalias 
+o ataques. Si el entorno digital no es respetuoso, se pierde el diálogo democrático y los ciudadanos optan por el silencio, lo que debilita la participación 
+colectiva en la toma de decisiones.
 
 3. ¿Qué riesgo puede generar para una comunidad?
 
-Respuesta:
+Respuesta: El principal riesgo es la fragmentación social y la normalización de la violencia digital, como el ciberbullying o la difusión de discursos de odio. 
+Esto puede escalar a conflictos reales fuera de la red y afectar la salud mental de los miembros más vulnerables de la comunidad.
 
 4. ¿Qué acción responsable podría tomar una comunidad frente a ese tema?
 
-Respuesta:
+Respuesta: Establecer y promover un "Decálogo de Convivencia" o pautas claras de respeto mutuo antes de difundir contenidos. Esto incluye verificar información 
+antes de compartirla para evitar la desinformación y denunciar colectivamente comportamientos abusivos de manera ética.
 
 5. ¿Cómo podría ayudar una plataforma digital comunitaria a informar mejor sobre ese tema?
 
-Respuesta:
+Respuesta: Actuando como un espacio de alfabetización mediática, donde se publiquen guías sobre el uso responsable de las TIC y se utilicen herramientas de 
+moderación que prioricen el lenguaje claro y constructivo. También puede crear foros de debate moderados que enseñen a la comunidad a disentir con respeto.
